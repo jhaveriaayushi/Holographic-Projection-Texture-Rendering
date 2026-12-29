@@ -2,7 +2,7 @@
 
 My fourth-year Engineering project at the University of Cambridge (2024): using holograms to project textures that appear to have real depth.
 
-![Bubble wrap projected onto my layered screen and onto a flat surface](images/bubble-wrap.png)
+![Bubble wrap projected onto my layered screen and onto a flat surface](bubble-wrap.png)
 
 *A bubble wrap texture on my layered screen (left) and on an ordinary flat surface (right). My own photos.*
 
